@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Perpustakaan Pertanian - Home</title>
+
+<style>
+body { 
+    margin: 0; 
+    font-family: Arial, sans-serif; 
+    background: #f5f5f5; 
+}
+
+/* HEADER */
+.header {
+    width: 100%;
+    text-align: center;
+}
+.header img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: cover;
+}
+
+/* MENU */
+nav {
+    background: #0a5d36;
+    padding: 12px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    padding: 12px 18px;
+    margin: 0 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+nav a:hover {
+    background: #044822;
+    border-radius: 5px;
+}
+
+/* KONTEN */
+section {
+    max-width: 1000px;
+    margin: 25px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px #bbb;
+}
+h2 {
+    text-align: center;
+    color: #0a5d36;
+    margin-bottom: 25px;
+}
+
+/* KOTAK KOLEKSI */
+.koleksi-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.item {
+    flex: 1;
+    background: #e9ffe9;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.item a {
+    display: block;
+    margin-top: 12px;
+    padding: 10px;
+    background: #0a5d36;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+.item a:hover {
+    background: #044822;
+}
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <img src="LOGO HEADER.png" alt="Header">
+</div>
+
+<!-- MENU -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="koleksi_antiquariat.html">Koleksi Antiquariat</a>
+    <a href="koleksi_deposit.html">Koleksi Deposit</a>
+    <a href="koleksi_umum.html">Koleksi Umum</a>
+</nav>
+
+<!-- KONTEN UTAMA -->
+<section>
+    <h2>Koleksi Perpustakaan Pertanian</h2>
+
+    <div class="koleksi-box">
+
+        <!-- ANTIQUARIAT -->
+        <div class="item">
+            <img src="pic1.jpg" alt="Antiquariat">
+            <a href="koleksi-antiquariat.html">Koleksi Antiquariat</a>
+        </div>
+
+        <!-- DEPOSIT -->
+        <div class="item">
+            <img src="pic2.jpg" alt="Deposit">
+            <a href="koleksi-deposit.html">Koleksi Deposit</a>
+        </div>
+
+        <!-- UMUM -->
+        <div class="item">
+            <img src="pic3.jpg" alt="Koleksi Umum">
+            <a href="koleksi-umum.html">Koleksi Umum</a>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

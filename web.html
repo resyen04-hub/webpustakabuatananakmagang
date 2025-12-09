@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Perpustakaan Pertanian - Portal</title>
+  <style>
+    :root{
+      --primary:#0c6c39;
+      --muted:#6b6b6b;
+      --bg:#f6f7f4;
+      --card:#ffffff;
+      --accent:#f0f9f0;
+      --radius:10px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;background:var(--bg);color:#222}
+    header{background:linear-gradient(90deg,var(--primary),#0a5a30);color:#fff;padding:18px}
+    .container{max-width:1100px;margin:18px auto;padding:0 16px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .brand .logo{width:56px;height:56px;border-radius:8px;background:#fff3;padding:4px;display:flex;align-items:center;justify-content:center;color:var(--primary);font-weight:700}
+    nav{margin-top:12px}
+    .nav-list{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+    .nav-list a{display:inline-block;padding:8px 12px;border-radius:8px;color:#fff;text-decoration:none;background:rgba(255,255,255,0.08)}
+    .nav-list a.active{background:#fff;color:var(--primary);font-weight:700}
+    main{padding:18px 0}
+    .hero{background:var(--card);padding:22px;border-radius:var(--radius);display:flex;gap:20px;align-items:center}
+    .hero-left{flex:1}
+    .hero-right img{max-width:320px;border-radius:8px;display:block}
+    h1,h2{margin:0 0 10px 0}
+    p{margin:0 0 10px 0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:14px}
+    .card{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,0.05)}
+    .small{font-size:0.9rem;color:var(--muted)}
+    footer{padding:18px 0;color:#fff;background:linear-gradient(90deg,#084d2a,#0c6c39);margin-top:28px}
+    .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--primary);color:#fff;text-decoration:none}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.2)}
+    /* section hide/show */
+    section.page{display:none}
+    section.page.active{display:block}
+    /* responsive */
+    @media(max-width:700px){
+      .hero{flex-direction:column;align-items:flex-start}
+      .hero-right img{max-width:100%}
+    }
+    /* simple table */
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:10px;border-bottom:1px solid #eee;text-align:left}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo">PP</div>
+        <div>
+          <div style="font-weight:700;font-size:1.1rem">Perpustakaan Pertanian</div>
+          <div class="small">Balai Besar Perpustakaan &amp; Literasi Pertanian</div>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation" style="margin-top:12px">
+        <ul class="nav-list" id="nav">
+          <li><a href="#home" data-page="home" class="nav-link">Home</a></li>
+          <li><a href="#profil" data-page="profil" class="nav-link">Profil</a></li>
+          <li><a href="#layanan" data-page="layanan" class="nav-link">Layanan</a></li>
+          <li><a href="#publikasi" data-page="publikasi" class="nav-link">Publikasi</a></li>
+          <li><a href="#kepustakawanan" data-page="kepustakawanan" class="nav-link">Kepustakawanan</a></li>
+          <li><a href="#informasi-publik" data-page="informasi-publik" class="nav-link">Informasi Publik</a></li>
+          <li><a href="#survey-ikm" data-page="survey-ikm" class="nav-link">Survey IKM</a></li>
+          <li><a href="#zona-integritas" data-page="zona-integritas" class="nav-link">Zona Integritas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HOME -->
+    <section id="home" class="page active" aria-labelledby="homeTitle">
+      <div class="hero">
+        <div class="hero-left">
+          <h1 id="homeTitle">Selamat datang di Perpustakaan Pertanian</h1>
+          <p class="small">Sumber informasi tentang pertanian, agrokomoditas, teknologi pertanian, dan literasi pertanian untuk mendukung ketahanan pangan.</p>
+          <div class="actions">
+            <a class="btn" href="#publikasi">Lihat Publikasi</a>
+            <a class="btn ghost" href="#layanan">Pelayanan</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <img alt="Perpustakaan" src="https://via.placeholder.com/520x320?text=Perpustakaan+Pertanian">
+        </div>
+      </div>
+
+      <h2 style="margin-top:18px">Berita &amp; Pengumuman</h2>
+      <div class="grid" aria-live="polite">
+        <article class="card">
+          <strong>Program Pustaka Bergerak 2025</strong>
+          <div class="small muted">Diperbarui: 1 Des 2025</div>
+          <p class="small">Mobil pustaka keliling untuk meningkatkan literasi di wilayah perdesaan.</p>
+        </article>
+        <article class="card">
+          <strong>Pelatihan Digitalisasi Koleksi</strong>
+          <div class="small muted">Diperbarui: 15 Nov 2025</div>
+          <p class="small">Workshop untuk staf perpustakaan tentang digitalisasi arsip dan metadata.</p>
+        </article>
+        <article class="card">
+          <strong>Donasi Koleksi Baru</strong>
+          <div class="small muted">Diperbarui: 2 Okt 2025</div>
+          <p class="small">Buku-buku baru tentang sistem pertanian organik dan agroforestry.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROFIL -->
+    <section id="profil" class="page" aria-labelledby="profilTitle">
+      <h2 id="profilTitle">Profil</h2>
+      <div class="card">
+        <p><strong>Visi:</strong> Menjadi pusat informasi pertanian yang mendorong ketahanan pangan melalui literasi.</p>
+        <p><strong>Misi:</strong></p>
+        <ul>
+          <li>Menyediakan koleksi berkualitas tentang ilmu pertanian.</li>
+          <li>Mendukung penelitian dan edukasi pertanian.</li>
+          <li>Meningkatkan akses informasi untuk petani dan pemangku kepentingan.</li>
+        </ul>
+        <p class="small">Alamat: Jl. Contoh No. 1, Kota Pertanian • Telepon: (021) 123-456</p>
+      </div>
+    </section>
+
+    <!-- LAYANAN -->
+    <section id="layanan" class="page" aria-labelledby="layananTitle">
+      <h2 id="layananTitle">Layanan</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Peminjaman Buku</h3>
+          <p class="small">Syarat KTP, formulir pendaftaran, masa pinjam 14 hari.</p>
+        </div>
+        <div class="card">
+          <h3>Layanan Referensi</h3>
+          <p class="small">Konsultasi literatur dan pencarian sumber untuk penelitian.</p>
+        </div>
+        <div class="card">
+          <h3>Koleksi Digital</h3>
+          <p class="small">Akses e-book dan jurnal via portal perpustakaan.</p>
+        </div>
+        <div class="card">
+          <h3>Workshop &amp; Edukasi</h3>
+          <p class="small">Pelatihan literasi informasi dan digitalisasi arsip.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLIKASI -->
+    <section id="publikasi" class="page" aria-labelledby="publikasiTitle">
+      <h2 id="publikasiTitle">Publikasi</h2>
+      <div class="card">
+        <p class="small">Daftar publikasi ilmiah, modul, dan prosiding terkait pertanian.</p>
+        <table>
+          <thead><tr><th>Judul</th><th>Tahun</th><th>Jenis</th></tr></thead>
+          <tbody>
+            <tr><td>Teknik Irigasi Hemat Air</td><td>2024</td><td>Modul</td></tr>
+            <tr><td>Panduan Agroforestry</td><td>2023</td><td>Buku</td></tr>
+            <tr><td>Prosiding Seminar Pangan</td><td>2025</td><td>Prosiding</td></tr>
+          </tbody>
+        </table>
+        <p class="small">Ingin publikasi dipajang? Kirim via email ke publikasi@example.go.id</p>
+      </div>
+    </section>
+
+    <!-- KEPUSTAKAWANAN -->
+    <section id="kepustakawanan" class="page" aria-labelledby="kepustakawananTitle">
+      <h2 id="kepustakawananTitle">Kepustakawanan</h2>
+      <div class="card">
+        <p class="small">Informasi program pengembangan SDM perpustakaan: pelatihan kepustakawanan, sertifikasi, standarisasi layanan, dan program magang.</p>
+        <ul>
+          <li>Pelatihan Klasifikasi &amp; Katalogisasi</li>
+          <li>Manajemen Digital Repository</li>
+          <li>Pelayanan Informasi Berbasis Komunitas</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- INFORMASI PUBLIK -->
+    <section id="informasi-publik" class="page" aria-labelledby="infoPublikTitle">
+      <h2 id="infoPublikTitle">Informasi Publik</h2>
+      <div class="card">
+        <p class="small">Dokumen yang wajib disediakan untuk masyarakat (transparansi):</p>
+        <ul>
+          <li>Standar Layanan</li>
+          <li>Anggaran &amp; Laporan Tahunan</li>
+          <li>Kontak Pejabat Pengelola Informasi Publik</li>
+        </ul>
+        <p class="small">Unduh: <a href="#" onclick="alert('Contoh file PDF tidak tersedia di demo')">Laporan Tahunan 2024 (PDF)</a></p>
+      </div>
+    </section>
+
+    <!-- SURVEY IKM -->
+    <section id="survey-ikm" class="page" aria-labelledby="surveyTitle">
+      <h2 id="surveyTitle">Survey IKM (Indeks Kepuasan Masyarakat)</h2>
+      <div class="card">
+        <p class="small">Berikan penilaian Anda untuk layanan perpustakaan. Hasil survey membantu perbaikan layanan.</p>
+        <form id="surveyForm" onsubmit="return submitSurvey(event)">
+          <label class="small">1. Seberapa puas Anda dengan layanan peminjaman?</label><br>
+          <select id="q1" required>
+            <option value="">Pilih...</option>
+            <option>1 - Sangat Tidak Puas</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5 - Sangat Puas</option>
+          </select>
+          <div style="margin-top:8px">
+            <label class="small">2. Komentar (opsional)</label><br>
+            <textarea id="komentar" rows="3" style="width:100%;padding:8px;border-radius:6px"></textarea>
+          </div>
+          <div style="margin-top:10px">
+            <button class="btn" type="submit">Kirim Survey</button>
+          </div>
+        </form>
+        <div id="surveyMsg" class="small" style="margin-top:8px;color:green;display:none"></div>
+      </div>
+    </section>
+
+    <!-- ZONA INTEGRITAS -->
+    <section id="zona-integritas" class="page" aria-labelledby="zonaTitle">
+      <h2 id="zonaTitle">Zona Integritas</h2>
+      <div class="card">
+        <p class="small">Komitmen menuju wilayah bebas korupsi dan wilayah birokrasi bersih melayani. Informasi kebijakan, pengaduan, dan mekanisme penegakan disiplin.</p>
+        <ul>
+          <li>Pelayanan transparan</li>
+          <li>Saluran pengaduan: pengaduan@example.go.id</li>
+          <li>Whistleblowing system dan SOP penanganan</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap">
+      <div>
+        <strong>Perpustakaan Pertanian</strong>
+        <div class="small">© 2025 Balai Besar Perpustakaan &amp; Literasi Pertanian</div>
+      </div>
+      <div class="small">Alamat: Jl. Contoh No. 1 — Email: info@example.go.id</div>
+    </div>
+  </footer>
+
+  <script>
+    // Navigasi berdasarkan hash (single-file navigation)
+    const pages = document.querySelectorAll('section.page');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    function showPage(name){
+      pages.forEach(p => {
+        if(p.id === name) p.classList.add('active');
+        else p.classList.remove('active');
+      });
+      navLinks.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('data-page') === name);
+      });
+      // scroll to top of main content
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+
+    function handleHash(){
+      const h = location.hash.replace('#','') || 'home';
+      // handle kebetulan ada tanda hubung: mapping
+      const allowed = Array.from(pages).map(s => s.id);
+      const target = allowed.includes(h) ? h : 'home';
+      showPage(target);
+    }
+
+    window.addEventListener('hashchange', handleHash);
+    window.addEventListener('load', handleHash);
+
+    // simple survey handler (demo, no backend)
+    function submitSurvey(e){
+      e.preventDefault();
+      const q1 = document.getElementById('q1').value;
+      if(!q1){ alert('Pilih jawaban pada pertanyaan 1'); return false; }
+      // simulate submit
+      document.getElementById('surveyMsg').style.display = 'block';
+      document.getElementById('surveyMsg').textContent = 'Terima kasih! Survey Anda telah dikirim (demo).';
+      // reset form
+      setTimeout(()=> {
+        document.getElementById('surveyForm').reset();
+      },1200);
+      return false;
+    }
+  </script>
+</body>
+</html>
